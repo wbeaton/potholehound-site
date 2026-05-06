@@ -1,0 +1,9 @@
+# Local preview output (regenerated via `node build-preview.mjs`)
+preview/
+
+# Node dev dependencies (only used for local preview rendering)
+node_modules/
+package-lock.json
+
+# OS
+.DS_Store
